@@ -1,0 +1,37 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: grid;
+}
+
+main {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  position: relative;
+  width: 150px;
+  height: 150px;
+}
+
+.square {
+  width: 150px;
+  height: 150px;
+  background-color: orange;
+  border: 1px solid #000;
+  position: absolute;
+}
+
+.circle {
+  width: 120px;
+  height: 120px;
+  background-color: blue;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
