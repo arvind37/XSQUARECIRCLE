@@ -8,8 +8,11 @@ function App() {
     <>
     <main>
       <div className="container">
-        <div className='square'></div>
-        <div className='circle'></div>
+        <h1>Square & Circle</h1>
+        <div className='square'>
+          <div className='circle'></div>
+        </div>
+        
       </div>
     </main>
     </>

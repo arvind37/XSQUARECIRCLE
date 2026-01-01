@@ -13,8 +13,7 @@ main {
 
 .container {
   position: relative;
-  width: 150px;
-  height: 150px;
+  text-align: center;
 }
 
 .square {
